@@ -1,0 +1,6 @@
+{
+  "name": "ExamFlow",
+  "description": "Constraint Satisfaction university exam scheduling and conflict-free timetabling platform with real-time solver analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
